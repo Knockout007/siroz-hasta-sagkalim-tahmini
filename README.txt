@@ -68,7 +68,7 @@ komutları çalıştırın:
 
 Notebook'lar notebook klasöründe ve şu sırayla çalıştırılmalı:
 
-    01_veri_inceleme.ipynb         veriyi indirir ve inceler.
+    01_veri_inceleme.ipynb         veriyi inceler.
     02_veri_on_isleme.ipynb        veriyi hazırlar, veri/islenmis altına kaydeder.
     03_lojistik_regresyon.ipynb
     04_svm.ipynb
@@ -77,18 +77,24 @@ Notebook'lar notebook klasöründe ve şu sırayla çalıştırılmalı:
     07_knn.ipynb
     08_karsilastirma.ipynb         beş modelin sonuçlarını karşılaştırır.
 
-Sonra her bir  açın, kernel olarak .venv'i seçin ve
+Sonra her bir notebook'u açın, kernel olarak .venv'i seçin ve
 "Run All" ile çalıştırın. 03-07 arasındaki model notebook'ları birbirinden bağımsız,
 08 ise beşinin de çalışmış olmasını bekliyor. Ortak ayarlar ve fonksiyonlar
 notebook/ortak.py dosyasında. Her notebook'un son hücresi bir kontrol
 hücresi; "Kontrol geçti: ...!" yazıyorsa o notebook sorunsuz çalışmış demektir.
 
-Veri ilk çalıştırmada otomatik olarak indirilip
-veri/ham/siroz.csv olarak kaydedilir. Grafikler ciktilar/grafikler,
-tablolar ciktilar/tablolar klasörüne yazılır.
+Veri proje ile birlikte veri/ham/siroz.csv olarak geliyor. Dosya silinirse
+01 numaralı notebook veriyi UCI'den otomatik olarak yeniden indirir.
+Grafikler ciktilar/grafikler, tablolar ciktilar/tablolar klasörüne yazılır.
 
-Colab'de çalıştırmak için notebook'u yükleyip ilk kod hücresindeki
-"!pip install ucimlrepo" satırının başındaki # işaretini kaldırmanız yeterli.
+EK NOT: Colab'de çalıştırmak için yeni bir notebook açıp aşağıdaki kodu tek hücreye
+yapıştırmanız yeterli. Proje GitHub'dan indirilir, kütüphaneler kurulur ve
+8 notebook sırayla çalıştırılır:
+
+    !git clone https://github.com/Knockout007/siroz-hasta-sagkalim-tahmini.git
+    %cd siroz-hasta-sagkalim-tahmini
+    !pip install -q -r requirements.txt
+    !for f in notebook/0*.ipynb; do echo "== $f"; jupyter nbconvert --to notebook --execute --inplace "$f" 2>&1 | tail -1; done
 
 Rastgele işlemlerin hepsinde "RANDOM_STATE = 42" kullanıldığı için sonuçlar
 her çalıştırmada aynı çıkar.
