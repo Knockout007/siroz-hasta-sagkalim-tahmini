@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,roc_auc,cv_f1_macro,en_iyi_parametreler
+KNN,0.6785714285714286,0.47020202020202023,0.4574468085106383,0.45298257759316946,0.6700490084110556,0.5716689451762857,"{'n_neighbors': 3, 'weights': 'distance'}"

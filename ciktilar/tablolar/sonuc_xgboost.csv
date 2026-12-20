@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,roc_auc,cv_f1_macro,en_iyi_parametreler
+XGBoost,0.7261904761904762,0.5078787878787879,0.4957890070921986,0.49673202614379086,0.7158387324699101,0.5769757040484318,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100}"

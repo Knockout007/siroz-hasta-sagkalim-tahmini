@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,roc_auc,cv_f1_macro,en_iyi_parametreler
+Lojistik Regresyon,0.6547619047619048,0.5441696778078892,0.5161347517730497,0.515310489886761,0.7790810226155634,0.6289560433329875,{'C': 0.01}

@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,roc_auc,cv_f1_macro,en_iyi_parametreler
+Random Forest,0.7380952380952381,0.5687198067632849,0.5724290780141844,0.5674110835401158,0.7130929289455917,0.6364257535093467,"{'max_depth': 5, 'n_estimators': 100}"
